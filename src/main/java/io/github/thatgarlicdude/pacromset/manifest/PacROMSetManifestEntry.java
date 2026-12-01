@@ -129,9 +129,7 @@ public final class PacROMSetManifestEntry {
 			final int size) {
 		if (size < MIN_SIZE || size > MAX_SIZE) {
 			throw new IllegalArgumentException(
-					"The manifest entry's size is out of range."
-					+"It must be within " + MIN_SIZE + " or " + MAX_SIZE
-					+ ".");
+					"The manifest entry's size is out of range. It must be within " + MIN_SIZE + " or " + MAX_SIZE + ".");
 		}
 		this.name = Objects.requireNonNull(
 				name,

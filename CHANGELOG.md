@@ -1,4 +1,4 @@
-2026-11-26 GarlicDude <garlicdudedev@gmail.com>
+2026-12-1 GarlicDude <garlicdudedev@gmail.com>
 
 	JPacROMSetManifest Version 1.1.0
 	* Added ASCII separators in PacROMSetManifest.java.
