@@ -154,9 +154,7 @@ public final class PacROMSetManifestReader implements Closeable {
 				new ArrayList<PacROMSetManifestEntry>();
 		int separator = 0;
 		while (true) {
-			final PacROMSetManifestEntry manifestEntry =
-					readManifestEntry();
-			manifestList.add(manifestEntry);
+			manifestList.add(readManifestEntry());
 			separator = inputStream.read();
 			if (separator == -1) {
 				throw new EOFException(
