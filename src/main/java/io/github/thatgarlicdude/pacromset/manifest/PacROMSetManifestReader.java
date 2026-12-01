@@ -157,12 +157,12 @@ public final class PacROMSetManifestReader implements Closeable {
 		while (true) {
 			manifestList.add(readManifestEntry());
 			separator = inputStream.read();
-			if (separator == PacROMSetManifest.LIST_SEPARATOR) {
-				// Break out of the loop when there's a list separator.
-				break;
-			} else if (separator == PacROMSetManifest.ENTRY_SEPARATOR) {
+			if (separator == PacROMSetManifest.ENTRY_SEPARATOR) {
 				// Continue the loop when there's an entry separator.
 				continue;
+			} else if (separator == PacROMSetManifest.LIST_SEPARATOR) {
+				// Break out of the loop when there's a list separator.
+				break;
 			} else if (separator == -1) {
 				// Throw an error if the list is incomplete.
 				throw new EOFException(
